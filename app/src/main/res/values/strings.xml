@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Aplikasi Catat Keuangan</string>
+    <string name="label_total_saldo">Total Saldo Semua Dompet</string>
+    <string name="default_saldo">Rp 0</string>
+    <string name="menu_pemasukan">Pemasukan</string>
+    <string name="menu_pengeluaran">Pengeluaran</string>
+    <string name="menu_dompet">Dompet</string>
+    <string name="judul_catat_pemasukan">Catat Pemasukan (+)</string>
+    <string name="label_pilih_dompet">Pilih Dompet (Sumber Dana):</string>
+    <string name="hint_nominal">Nominal (contoh: 50000)</string>
+    <string name="hint_keterangan">Keterangan (contoh: Gaji / Makan Siang)</string>
+    <string name="btn_simpan_pemasukan">Simpan Pemasukan</string>
+    <string name="judul_tambah_dompet">Tambah Sumber Dana / Dompet</string>
+    <string name="hint_nama_dompet">Nama Dompet (contoh: BCA / GoPay)</string>
+    <string name="hint_saldo_awal">Saldo Awal (contoh: 250000)</string>
+    <string name="btn_simpan_dompet">Simpan Dompet Baru</string>
+    <string name="label_riwayat_transaksi">Riwayat Transaksi Terbaru (Ketuk untuk batalkan):</string>
+</resources>
